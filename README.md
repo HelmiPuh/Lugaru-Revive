@@ -1,4 +1,4 @@
-# Lugaru HD REVIVE
+# Lugaru HD Revive
 
 Unofficial mod for Lugaru HD, based on the open source [OSS Lugaru](https://gitlab.com/osslugaru/lugaru) code.
 
