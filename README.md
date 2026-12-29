@@ -3,7 +3,7 @@
 Unofficial mod for Lugaru HD, based on the open source [OSS Lugaru](https://gitlab.com/osslugaru/lugaru) code.
 
 ## Features
-- Resolutions up to 2560x1440, mouse sensitivity, FOV, FPS limit
+- Resolutions up to 2560x1440, mouse sensitivity, FOV
 - God mode and noclip with rebindable keys (Numpad 1 and Numpad 2)
 - Fixed slow motion freeze and mouse sensitivity on fast movement
 - Menu: **U + I**
